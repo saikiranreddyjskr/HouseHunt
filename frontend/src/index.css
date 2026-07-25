@@ -317,8 +317,42 @@ h1, h2, h3, h4, h5, h6, .brand-font {
 
 /* Footer */
 .footer-custom {
-  background: var(--dark-bg);
-  color: #a5adba;
+  background: #0b1727;
+  color: #e5e7eb;
   margin-top: auto;
   padding: 50px 0 25px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  padding-left: 4px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.footer-social-icon {
+  color: #94a3b8;
+  font-size: 1.2rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.footer-social-icon:hover {
+  color: #38bdf8;
+  transform: translateY(-2px);
+}
+
+.footer-sublink {
+  color: #94a3b8;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-sublink:hover {
+  color: #ffffff;
 }

@@ -294,7 +294,8 @@ const indianPropertiesDataset = [
     area: 1100,
     amenities: ['24x7 Security', 'Power Backup', 'Lift', 'Gym', 'Covered Parking', 'Balcony'],
     images: [
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80',
+      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80'
     ],
     status: 'approved'
   },
@@ -532,7 +533,7 @@ const indianPropertiesDataset = [
     amenities: ['24x7 Security', 'Covered Parking', 'Balcony', 'Furnished', 'Pet Friendly', 'Power Backup'],
     images: [
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80'
     ],
     status: 'approved'
   },

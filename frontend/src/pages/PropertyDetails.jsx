@@ -130,6 +130,12 @@ const PropertyDetails = () => {
   const daysCount = calculateDays();
   const formattedPrice = property.price ? property.price.toLocaleString('en-IN') : '0';
 
+  const canEdit = isAuthenticated && user && (
+    user.role === 'admin' ||
+    user.role === 'owner' ||
+    (property.owner && (user._id === property.owner._id || user._id === property.owner))
+  );
+
   return (
     <div className="container py-5">
       {/* Breadcrumb */}
@@ -144,13 +150,18 @@ const PropertyDetails = () => {
       {/* Header Info */}
       <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-start mb-4 gap-3">
         <div>
-          <div className="d-flex align-items-center gap-2 mb-2">
+          <div className="d-flex flex-wrap align-items-center gap-2 mb-2">
             <span className="badge bg-housing text-white px-3 py-2 rounded-pill fw-semibold">
               {property.bedrooms} BHK {property.propertyType}
             </span>
             <span className="badge bg-success text-white px-3 py-2 rounded-pill fw-semibold">
               <i className="bi bi-patch-check-fill me-1"></i> HOUSING VERIFIED
             </span>
+            {canEdit && (
+              <Link to={`/properties/${property._id}/edit`} className="btn btn-warning btn-sm rounded-pill px-3 fw-bold shadow-sm">
+                <i className="bi bi-pencil-square me-1"></i> Edit Listing & Pictures
+              </Link>
+            )}
           </div>
           <h2 className="fw-extrabold brand-font text-dark mb-2">{property.title}</h2>
           <div className="text-muted d-flex align-items-center gap-2">
