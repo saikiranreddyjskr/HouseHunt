@@ -33,7 +33,8 @@ const AddEditProperty = () => {
   ];
 
   const indianMetroCities = [
-    'Mumbai', 'Bengaluru', 'Delhi NCR', 'Hyderabad', 'Pune', 'Chennai', 'Kolkata', 'Ahmedabad'
+    'Mumbai', 'Bengaluru', 'Delhi NCR', 'Hyderabad', 'Pune', 'Chennai',
+    'Kolkata', 'Ahmedabad', 'Jaipur', 'Goa', 'Kochi', 'Chandigarh'
   ];
 
   useEffect(() => {

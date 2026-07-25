@@ -14,12 +14,18 @@ const Home = () => {
   const navigate = useNavigate();
 
   const metroCities = [
-    { name: 'Mumbai', img: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=600&q=80', tagline: 'Marine Drive & Suburban Flats' },
-    { name: 'Bengaluru', img: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=600&q=80', tagline: 'Whitefield, Indiranagar & HSR' },
-    { name: 'Delhi NCR', img: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=600&q=80', tagline: 'Gurgaon, Noida & South Delhi' },
-    { name: 'Hyderabad', img: 'https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=600&q=80', tagline: 'Gachibowli & Jubilee Hills' },
+    { name: 'Mumbai', img: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=600&q=80', tagline: 'Marine Drive & Powai' },
+    { name: 'Bengaluru', img: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=600&q=80', tagline: 'Whitefield & Indiranagar' },
+    { name: 'Delhi NCR', img: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=600&q=80', tagline: 'Gurgaon & Cyber City' },
+    { name: 'Hyderabad', img: 'https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=600&q=80', tagline: 'Jubilee Hills & HITEC' },
     { name: 'Pune', img: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=600&q=80', tagline: 'Koregaon Park & Baner' },
-    { name: 'Chennai', img: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80', tagline: 'OMR & Adyar' }
+    { name: 'Chennai', img: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=600&q=80', tagline: 'OMR & Adyar' },
+    { name: 'Kolkata', img: 'https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=600&q=80', tagline: 'Salt Lake & Park St' },
+    { name: 'Ahmedabad', img: 'https://images.unsplash.com/photo-1609825488888-3a766db05542?auto=format&fit=crop&w=600&q=80', tagline: 'Prahlad Nagar & Bodakdev' },
+    { name: 'Jaipur', img: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=600&q=80', tagline: 'C-Scheme & Vaishali' },
+    { name: 'Goa', img: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80', tagline: 'Anjuna, Baga & Panaji' },
+    { name: 'Kochi', img: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80', tagline: 'Marine Drive & Fort Kochi' },
+    { name: 'Chandigarh', img: 'https://images.unsplash.com/photo-1590059397637-2384a6c8e388?auto=format&fit=crop&w=600&q=80', tagline: 'Sector 17 & Mohali' }
   ];
 
   useEffect(() => {

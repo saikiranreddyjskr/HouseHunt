@@ -188,9 +188,12 @@ You can use these credentials to test all roles immediately, or use the **Quick 
 
 | Role | Email | Password | Account Name |
 | :--- | :--- | :--- | :--- |
-| **Admin** | `admin@househunt.com` | `adminpassword123` | Rajesh Kumar (Super Admin) |
-| **Owner / Host** | `owner@househunt.com` | `ownerpassword123` | Priya Sharma (Host) |
-| **Renter (User)** | `user@househunt.com` | `userpassword123` | Rohan Mehta (Renter) |
+| **Admin (1 Account)** | `admin@househunt.com` | `adminpassword123` | Rajesh Kumar (Super Admin) |
+| **Single Owner (1 Account)** | `owner@househunt.com` | `ownerpassword123` | Priya Sharma (Property Owner) |
+| **Rental Member 1** | `user@househunt.com` | `userpassword123` | Rohan Mehta (Rental Member) |
+| **Rental Member 2** | `sneha@househunt.com` | `snehapassword123` | Sneha Patel (Rental Member) |
+| **Rental Member 3** | `rahul@househunt.com` | `rahulpassword123` | Rahul Verma (Rental Member) |
+| **Rental Member 4** | `kavita@househunt.com` | `kavitapassword123` | Kavita Reddy (Rental Member) |
 
 ---
 

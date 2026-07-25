@@ -127,14 +127,28 @@ const Login = () => {
                   className="btn btn-outline-primary btn-sm rounded-pill px-3"
                   onClick={() => handleQuickFill('owner@househunt.com', 'ownerpassword123')}
                 >
-                  <i className="bi bi-building me-1"></i> Owner
+                  <i className="bi bi-building me-1"></i> Single Owner
                 </button>
                 <button
                   type="button"
-                  className="btn btn-outline-success btn-sm rounded-pill px-3"
+                  className="btn btn-outline-success btn-sm rounded-pill px-2"
                   onClick={() => handleQuickFill('user@househunt.com', 'userpassword123')}
                 >
-                  <i className="bi bi-person me-1"></i> Renter
+                  <i className="bi bi-person me-1"></i> Renter (Rohan)
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline-success btn-sm rounded-pill px-2"
+                  onClick={() => handleQuickFill('sneha@househunt.com', 'snehapassword123')}
+                >
+                  <i className="bi bi-person me-1"></i> Renter (Sneha)
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-outline-success btn-sm rounded-pill px-2"
+                  onClick={() => handleQuickFill('rahul@househunt.com', 'rahulpassword123')}
+                >
+                  <i className="bi bi-person me-1"></i> Renter (Rahul)
                 </button>
               </div>
             </div>

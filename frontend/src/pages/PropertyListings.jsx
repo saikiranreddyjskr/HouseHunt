@@ -29,7 +29,8 @@ const PropertyListings = () => {
   ];
 
   const indianMetroCities = [
-    'Mumbai', 'Bengaluru', 'Delhi NCR', 'Hyderabad', 'Pune', 'Chennai', 'Kolkata', 'Ahmedabad'
+    'Mumbai', 'Bengaluru', 'Delhi NCR', 'Hyderabad', 'Pune', 'Chennai',
+    'Kolkata', 'Ahmedabad', 'Jaipur', 'Goa', 'Kochi', 'Chandigarh'
   ];
 
   const fetchProperties = async (page = 1) => {
